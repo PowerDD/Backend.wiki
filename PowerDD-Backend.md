@@ -1,5 +1,12 @@
 ### PowerDD Backend ###
 
 ## Menu ##
+### Guest ###
 ### Member ###
-### Member ###
+### Dealer ###
+### Sale ###
+### Head Sale ###
+### Manager ###
+### Officer ###
+### SEO ###
+### Administrator ###
